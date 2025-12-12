@@ -18,7 +18,7 @@
     "vue": "2.7.16",
     "vue-inline-svg": "2.1.4",
     "vue-router": "3.6.5",
-    "vuetify": "2.7.2"
+    "vuetify": "3.11.3"
   },
   "devDependencies": {
     "@babel/core": "7.26.0",
